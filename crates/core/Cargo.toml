@@ -20,4 +20,4 @@ thiserror = { workspace = true }
 sgp4 = { version = "2.4", optional = true }
 
 [dev-dependencies]
-approx = "0.5"
+approx = "0.7"
